@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_home"
+        android:icon="@drawable/ic_home_24"
+        android:title="@string/home"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh_24"
+        android:title="@string/refresh"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_text_plus"
+        android:icon="@drawable/ic_text_increase_24"
+        android:title="@string/text_larger"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_text_minus"
+        android:icon="@drawable/ic_text_decrease_24"
+        android:title="@string/text_smaller"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_share_24"
+        android:title="@string/share_app"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_privacy"
+        android:icon="@drawable/ic_policy_24"
+        android:title="@string/privacy_policy"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:icon="@drawable/ic_info_24"
+        android:title="@string/about_app"
+        app:showAsAction="never" />
+</menu>

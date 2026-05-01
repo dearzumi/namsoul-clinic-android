@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">남서울내과</string>
+    <string name="home">Home</string>
+    <string name="refresh">Refresh</string>
+    <string name="text_larger">Larger text</string>
+    <string name="text_smaller">Smaller text</string>
+    <string name="error_title">Unable to load page</string>
+    <string name="error_title_ssl">Secure connection issue</string>
+    <string name="error_message">Check your internet connection, then tap Try again.</string>
+    <string name="ssl_error_message">The secure connection could not be verified. For your safety, loading was stopped. If this continues, please contact the clinic.</string>
+    <string name="retry">Try again</string>
+    <string name="text_zoom_percent">Text size: %1$d%%</string>
+    <string name="share_app">Share</string>
+    <string name="privacy_policy">Privacy policy (web)</string>
+    <string name="about_app">About this app</string>
+    <string name="about_message_fmt">Version %1$s\n\nThis app shows the official 남서울내과 website in a secure in-app browser. Medical and administrative information follows what the clinic publishes on its website.</string>
+    <string name="about_open_portal">Open website</string>
+    <string name="share_body">남서울내과 — official information: %1$s</string>
+    <string name="download_continue_in_browser">Opening the download in a secure browser view…</string>
+    <string name="nav_back">이전</string>
+    <string name="nav_home_short">홈</string>
+    <string name="nav_forward">다음</string>
+    <string name="nav_more">더보기</string>
+    <!-- Official address on clinic site (RoadInfo) for geo: / maps search -->
+    <string name="map_geo_query">서울 노원구 노해로 488 남서울내과의원</string>
+</resources>

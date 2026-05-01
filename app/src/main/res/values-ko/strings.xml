@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">남서울내과</string>
+    <string name="home">처음으로</string>
+    <string name="refresh">새로고침</string>
+    <string name="text_larger">글자 크게</string>
+    <string name="text_smaller">글자 작게</string>
+    <string name="error_title">페이지를 불러올 수 없습니다</string>
+    <string name="error_title_ssl">보안 연결 문제</string>
+    <string name="error_message">인터넷 연결을 확인한 드리 아래에서 다시 시도해 주세요.</string>
+    <string name="ssl_error_message">보안 연결을 확인할 수 없어 안전을 위해 로딩을 중단했습니다. 증상이 계속되면 내원하여 문의해 주세요.</string>
+    <string name="retry">다시 시도</string>
+    <string name="text_zoom_percent">글자 크기: %1$d%%</string>
+    <string name="share_app">공유</string>
+    <string name="privacy_policy">개인정보 처리방침 (웹)</string>
+    <string name="about_app">앱 정보</string>
+    <string name="about_message_fmt">버전 %1$s\n\n본 앱은 남서울내과 공식 웹사이트를 보안 뷰어로 표시합니다. 진료·안내 내용은 병원 웹사이트에 게시된 내용이 기준입니다.</string>
+    <string name="about_open_portal">웹사이트 열기</string>
+    <string name="share_body">남서울내과 공식 안내: %1$s</string>
+    <string name="download_continue_in_browser">보안 브라우저 화면에서 다운로드를 진행합니다…</string>
+    <string name="nav_back">이전</string>
+    <string name="nav_home_short">홈</string>
+    <string name="nav_forward">다음</string>
+    <string name="nav_more">더보기</string>
+    <string name="map_geo_query">서울 노원구 노해로 488 남서울내과의원</string>
+</resources>

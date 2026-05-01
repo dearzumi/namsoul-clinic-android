@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Clinic IIS serves the site on HTTP only; HTTPS returns 404 on this host. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">xn--vb0bq3ebb340kftg.kr</domain>
+    </domain-config>
+    <!-- Hospital CMS hosts logos/banners on http://newfileserver*.drline.net (blocked without this). -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">drline.net</domain>
+    </domain-config>
+</network-security-config>

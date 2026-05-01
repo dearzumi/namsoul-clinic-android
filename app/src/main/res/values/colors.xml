@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#0D47A1</color>
+    <color name="md_primary_container">#E3F2FD</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_surface">#F7FAFF</color>
+    <color name="md_nav_divider">#1F000000</color>
+    <color name="error_panel_bg">#FFF8F5</color>
+    <color name="splash_background">#0D47A1</color>
+    <color name="bottom_nav_bg">#F5F5F5</color>
+    <color name="bottom_nav_divider">#E0E0E0</color>
+    <!-- Teal accent (web-style bottom bar); muted when inactive -->
+    <color name="bottom_nav_teal">#00897B</color>
+    <color name="bottom_nav_muted">#BDBDBD</color>
+</resources>
