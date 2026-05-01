@@ -9,11 +9,19 @@
 
 ## GitHub에 올리기 (한 번만)
 
-터미널에서 **GitHub에 로그인한 뒤** 저장소 폴더에서:
+저장소 루트에서 **먼저** `gh auth login`으로 로그인한 뒤, 아래 **둘 중 하나**만 실행하면 됩니다.
+
+PowerShell에서 실행 정책 때문에 `.ps1`이 막히면 **배치 파일**을 쓰세요:
 
 ```powershell
-gh auth login
-.\scripts\push-to-github.ps1
+cd C:\Users\Administrator\repos\namsoul-clinic-android
+.\scripts\push-to-github.cmd
+```
+
+또는 한 줄로:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\push-to-github.ps1
 ```
 
 또는 수동으로 빈 저장소를 만든 다음:
